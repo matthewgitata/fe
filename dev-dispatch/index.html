@@ -19,123 +19,139 @@
         </nav>
       </header>
 
-      <article>
-        <header class="post-header">
-          <h2>HTML: The Foundational Language of the Web</h2>
+      <div class="row">
+        <article>
+          <header class="post-header">
+            <h2>HTML: The Foundational Language of the Web</h2>
 
-          <img
-            src="img/matthew-robertson.jpg"
-            alt="Matthew Robertson"
-            height="50"
-            width="50"
-          />
+            <div class="author-box">
+              <img
+                src="img/matthew-robertson.jpg"
+                alt="Matthew Robertson"
+                height="50"
+                width="50"
+              />
 
-          <p id="author">
-            Published by <strong>Matthew Robertson</strong> on Monday, June
-            21st, 2027
+              <p id="author" class="author">
+                Published by <strong>Matthew Robertson</strong> on Monday, June
+                21st, 2027
+              </p>
+            </div>
+
+            <img
+              src="img/post-img.jpg"
+              alt="HTML Code on a screen"
+              width="500"
+              height="200"
+              class="post-img"
+            />
+          </header>
+
+          <p>
+            Every modern site and web app runs on three
+            <em>core</em> technologies: HTML, CSS, and JavaScript. Together,
+            they form the bedrock of the web.
+          </p>
+          <p>
+            Here, we'll look closely at HTML—what it actually does, and why it's
+            worth picking up.
           </p>
 
-          <img
-            src="img/post-img.jpg"
-            alt="HTML Code on a screen"
-            width="500"
-            height="200"
-            class="post-img"
-          />
-        </header>
+          <h3>What is HTML?</h3>
+          <p>
+            HTML stands for <strong>H</strong>yper<strong>T</strong>ext
+            <strong>M</strong>arkup <strong>L</strong>anguage. Rather than a
+            programming language, it is a markup language used to organize and
+            define the content on a page.
+          </p>
+          <p>
+            It relies on elements to identify different pieces of content—such
+            as paragraphs, headings, links, images, and video. Browsers read
+            this markup and turn it into the pages you see on screen.
+          </p>
+          <p>A typical HTML element has three parts:</p>
+          <ol>
+            <li>The opening tag</li>
+            <li>The closing tag</li>
+            <li>The content inside</li>
+          </ol>
+          <p>
+            For a deeper reference, check out
+            <a
+              href="https://developer.mozilla.org/en-US/docs/Web/HTML"
+              target="_blank"
+              >MDN Web Docs.</a
+            >
+          </p>
 
-        <p>
-          Every modern site and web app runs on three
-          <em>core</em> technologies: HTML, CSS, and JavaScript. Together, they
-          form the bedrock of the web.
-        </p>
-        <p>
-          Here, we'll look closely at HTML—what it actually does, and why it's
-          worth picking up.
-        </p>
+          <h3>Why Learn HTML?</h3>
+          <p>
+            There are plenty of reasons to learn the web's core building block.
+            Here are five:
+          </p>
+          <ul>
+            <li>
+              To work directly with the foundational language of web development
+            </li>
+            <li>
+              To build clean, custom pages from scratch rather than leaning only
+              on site builders like WordPress or Wix
+            </li>
+            <li>To create interactive web applications</li>
+            <li>To turn a few heads among your friends</li>
+            <li>To enjoy the process 😃</li>
+          </ul>
+          <p>Hope you picked up something useful. Until next time!</p>
+        </article>
 
-        <h3>What is HTML?</h3>
-        <p>
-          HTML stands for <strong>H</strong>yper<strong>T</strong>ext
-          <strong>M</strong>arkup <strong>L</strong>anguage. Rather than a
-          programming language, it is a markup language used to organize and
-          define the content on a page.
-        </p>
-        <p>
-          It relies on elements to identify different pieces of content—such as
-          paragraphs, headings, links, images, and video. Browsers read this
-          markup and turn it into the pages you see on screen.
-        </p>
-        <p>A typical HTML element has three parts:</p>
-        <ol>
-          <li>The opening tag</li>
-          <li>The closing tag</li>
-          <li>The content inside</li>
-        </ol>
-        <p>
-          For a deeper reference, check out
-          <a
-            href="https://developer.mozilla.org/en-US/docs/Web/HTML"
-            target="_blank"
-            >MDN Web Docs.</a
-          >
-        </p>
-
-        <h3>Why Learn HTML?</h3>
-        <p>
-          There are plenty of reasons to learn the web's core building block.
-          Here are five:
-        </p>
-        <ul>
-          <li>
-            To work directly with the foundational language of web development
-          </li>
-          <li>
-            To build clean, custom pages from scratch rather than leaning only
-            on site builders like WordPress or Wix
-          </li>
-          <li>To create interactive web applications</li>
-          <li>To turn a few heads among your friends</li>
-          <li>To enjoy the process 😃</li>
-        </ul>
-        <p>Hope you picked up something useful. Until next time!</p>
-      </article>
-
-      <aside>
-        <h4>Related Posts</h4>
-        <ul class="related">
-          <li>
-            <img
-              src="img/related-1.jpg"
-              alt="learn web dev"
-              height="100"
-              width="100"
-            />
-            <a href="#">Learning Web Development Without Getting Lost</a>
-            <p class="related-author">by Hannah Brooks</p>
-          </li>
-          <li>
-            <img
-              src="img/related-2.jpg"
-              alt="capabilities-of-modern-css"
-              height="100"
-              width="100"
-            />
-            <a href="#">Hidden Capabilities of Modern CSS</a>
-            <p class="related-author">by Daniel Ortiz</p>
-          </li>
-          <li>
-            <img
-              src="img/related-3.jpg"
-              alt="js-mastery"
-              height="100"
-              width="100"
-            />
-            <a href="#">What Makes JavaScript worth Mastering</a>
-            <p class="related-author">by Matthew M</p>
-          </li>
-        </ul>
-      </aside>
+        <aside>
+          <h4>Related Posts</h4>
+          <ul class="related">
+            <li class="related-post">
+              <img
+                src="img/related-1.jpg"
+                alt="learn web dev"
+                height="100"
+                width="100"
+              />
+              <div>
+                <a href="#" class="related-link"
+                  >Learning Web Development Without Getting Lost</a
+                >
+                <p class="related-author">by Hannah Brooks</p>
+              </div>
+            </li>
+            <li class="related-post">
+              <img
+                src="img/related-2.jpg"
+                alt="capabilities-of-modern-css"
+                height="100"
+                width="100"
+              />
+              <div>
+                <a href="#" class="related-link"
+                  >Hidden Capabilities of Modern CSS</a
+                >
+                <p class="related-author">by Daniel Ortiz</p>
+              </div>
+            </li>
+            <li class="related-post">
+              <img
+                src="img/related-3.jpg"
+                alt="js-mastery"
+                height="100"
+                width="100"
+              />
+              <div>
+                <a href="#" class="related-link"
+                  >What Makes JavaScript worth Mastering</a
+                >
+                <p class="related-author">by Matthew M</p>
+              </div>
+            </li>
+          </ul>
+        </aside>
+      </div>
 
       <footer>
         <p id="copyright">
